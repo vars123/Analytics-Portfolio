@@ -10,7 +10,7 @@ Welcome to my Analytics Portfolio! This repository showcases a collection of my 
 | Project | Description | Tools |
 |---|---|---|
 | [Airbnb Data Exploration](#) | Exploratory data analysis of Airbnb listing data to uncover pricing and availability trends. | `Python` `pandas` |
-| [Do Women Really Outscore Men in International Soccer?](#) | A hypothesis test comparing scoring rates in men's vs. women's FIFA World Cup matches. | `Python` `SciPy` `pingouin` |
+| [Do Women Really Outscore Men in International Soccer?](https://github.com/vars123/Do-Women-Really-Outscore-Men-in-International-Soccer-/tree/master) | A hypothesis test comparing scoring rates in men's vs. women's FIFA World Cup matches. | `Python` `SciPy` `pingouin` |
 
 
 
